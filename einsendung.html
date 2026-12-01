@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einsendung – Adventskalender der erfreulichen Tiere</title>
+<meta name="description" content="Ein erfreuliches Tier für den Adventskalender einsenden.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦔</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root { --bg: #f5efe3; --paper: #fffaf0; --ink: #24302b; --muted: #6b716a; --line: #e2d8c4; --green: #2f5a4a; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #141a17; --paper: #1d2521; --ink: #ece5d6; --muted: #a3a99f; --line: #2d3832; --green: #8fc4ad; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--green); }
+main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+h1 { font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: clamp(28px, 6vw, 42px); line-height: 1.1; margin: 0 0 16px; text-wrap: balance; }
+h2 { font-family: Fraunces, Georgia, serif; font-size: 21px; margin: 0 0 6px; }
+p { margin: 0 0 14px; text-wrap: pretty; }
+.ways { display: grid; gap: 14px; margin: 26px 0; }
+.way { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+.way p { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+.btn { display: inline-block; text-decoration: none; font-weight: 600; font-size: 15px; padding: 9px 18px; border-radius: 999px; background: var(--ink); color: var(--bg); }
+.btn:hover { opacity: .85; }
+.small { color: var(--muted); font-size: 14px; }
+.back { display: inline-block; margin-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Ein erfreuliches Tier einsenden</h1>
+  <p>Du hast ein Bild von einem erfreulichen Tier und ein paar Sätze dazu? Schick uns beides in <strong>einer</strong> Nachricht, entweder über Telegram oder über Signal. Statt eines Bildes geht auch ein Link zu einem Bild.</p>
+  <div class="ways">
+    <div class="way">
+      <h2>Per Telegram</h2>
+      <p>An unseren Bot. Er bestätigt dir, dass die Einsendung angekommen ist.</p>
+      <a class="btn" href="https://t.me/erfreulichetierebot?start=einsendung" rel="noopener">Telegram öffnen</a>
+    </div>
+    <div class="way">
+      <h2>Per Signal</h2>
+      <p>An <strong>freu.88</strong>. Deine Nachricht kommt als Anfrage an, wir antworten von Hand.</p>
+      <a class="btn" href="https://signal.me/#eu/uhZAQt0wM7QzsCeLzWQ7Jwg_yJHHl1TcJ3r9X0AtnP6Gm-9OU4FAybDGdJANjNgl" rel="noopener">Signal öffnen</a>
+    </div>
+  </div>
+  <p class="small">Helena und Tim schauen sich alles an. Nicht jede Einsendung wird veröffentlicht, und Texte können wir kürzen oder anpassen. Mit dem Senden bestätigst du, dass du das Bild verwenden darfst und dass Bild und Text im Adventskalender erscheinen dürfen (Telegram-Kanal, Signal-Gruppe, diese Website). Deinen Namen nennen wir nur, wenn du ihn in den Text schreibst.</p>
+  <p class="small">Datenschutz: Wir sehen deinen Telegram- bzw. Signal-Namen und nutzen ihn nur für Rückfragen. Er wird nicht veröffentlicht und nicht weitergegeben.</p>
+  <a class="back" href="./">← Zurück zum Adventskalender</a>
+</main>
+</body>
+</html>
